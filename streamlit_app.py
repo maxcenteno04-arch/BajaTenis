@@ -49,7 +49,7 @@ if uploaded_file is not None:
         products_to_summarize = [
             'Renta de Cancha', 'Renta pala', 'Gatorade 600 ml', 'Electrolit',
             'Agua 1 lt', 'Pelotas NOX Pro Titanium', 'Agua Mineral', 'Snickers',
-            'Coca-Cola 355 ml', 'Overgrip NOX', 'Happy', 'Pelotas PENN Championship', 'Wildcat'
+            'Coca-Cola 355 ml', 'Overgrip NOX', 'Happy', 'Pelotas PENN Championship','Wildcat'
         ]
         
         description_to_number_map = {
