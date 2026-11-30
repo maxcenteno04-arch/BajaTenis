@@ -197,7 +197,7 @@ if uploaded_file is not None:
             custom_product_order = [
                 'Renta de Cancha', 'Renta pala', 'Pelotas NOX Pro Titanium',
                 'Pelotas PENN Championship', 'Overgrip NOX', 'Agua 1 lt',
-                'Gatorade 600 ml', 'Electrolit', 'Agua Mineral', 'Coca-Cola 355 ml', 'Wildcat'
+                'Gatorade 600 ml', 'Electrolit', 'Agua Mineral', 'Coca-Cola 355 ml', 'Wildcat',
                 'Happy', 'Snickers',
             ]
             final_sales_summary_mapped['Producto'] = pd.Categorical(final_sales_summary_mapped['Producto'], categories=custom_product_order, ordered=True)
